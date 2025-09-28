@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="lidah" size="50.000000 40.000000" />
+    <ImageTarget name="kulit" size="10.000000 6.443850" />
+  </Tracking>
+</QCARConfig>
