@@ -31,3 +31,6 @@ Thumbs.db
 .vs/
 .idea/
 .gradle/
+# Vuforia / paket besar
+Packages/com.ptc.vuforia.engine-*.tgz
+*.tgz
