@@ -8,7 +8,12 @@
 [Mm]emoryCaptures/
 [Rr]ecordings/
 UserSettings/
+# Lock/temporary config files that shouldn't be versioned
 ProjectSettings/EditorBuildSettings.asset.lock
+
+# Addressables (build outputs) - optional, uncomment if you generate these
+# Assets/StreamingAssets/aa/
+# ServerData/
 
 # Auto-generated project files
 *.csproj
@@ -17,20 +22,57 @@ ProjectSettings/EditorBuildSettings.asset.lock
 *.pidb
 *.svd
 *.pdb
+*.mdb
 
 # OS junk
 .DS_Store
 Thumbs.db
 
+# Temp / backups
+*.tmp
+*.temp
+*.bak
+*.old
+*~
+~$*
+
+# === Unity packages / exports (big) ===
+*.unitypackage
+
 # === Android / iOS build artifacts ===
 *.apk
 *.aab
 *.ipa
+# Keystores (jaga rahasia!)
+*.keystore
+*.jks
 
-# === IDE caches (opsional, kalau pakai) ===
+# === IDE / Tooling caches ===
 .vs/
 .idea/
+.vscode/
 .gradle/
-# Vuforia / paket besar
+.gradle/
+**/.gradle/
+*.iml
+
+# JetBrains Fleet / others (opsional)
+.fleet/
+
+# === Vuforia / Large packages ===
 Packages/com.ptc.vuforia.engine-*.tgz
+# Kalau mau amankan semua arsip besar, boleh aktifkan:
 *.tgz
+*.zip
+*.7z
+*.rar
+
+# === Node / Yarn (kalau ada tooling tambahan) ===
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# === Misc (opsional) ===
+# Crash/diagnostics
+*.dmp
+*.stackdump
